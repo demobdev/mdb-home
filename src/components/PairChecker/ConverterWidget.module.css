@@ -1,0 +1,318 @@
+.widget {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 32px;
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+  backdrop-filter: blur(12px);
+}
+
+/* Inputs */
+.inputsRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .inputsRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.inputGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tokenRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tokenLogo {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.select {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: var(--color-white);
+  font-family: var(--font-phonic);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 12px;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  transition: border-color 0.2s;
+}
+
+.select:focus {
+  border-color: var(--color-neon);
+}
+
+.amountInput {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: var(--color-white);
+  font-family: var(--font-phonic);
+  font-size: 24px;
+  font-weight: 600;
+  padding: 12px 16px;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+.amountInput:focus {
+  border-color: var(--color-neon);
+}
+
+.outputField {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 16px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.outputValue {
+  font-family: var(--font-phonic);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.loadingDot, .placeholder {
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.errorMsg {
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Switch button */
+.switchBtn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-bottom: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.switchBtn:hover {
+  background: var(--color-neon);
+  color: #000;
+  border-color: var(--color-neon);
+}
+
+/* Status row */
+.statusRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.badgeSupported {
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.1);
+  border: 1px solid rgba(74, 222, 128, 0.25);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.badgeUnsupported {
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.networkLabel {
+  font-size: 12px;
+  font-family: var(--font-sans);
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Quote error */
+.quoteError {
+  font-size: 13px;
+  color: rgba(255, 180, 60, 0.8);
+  margin-top: 12px;
+}
+
+/* CTAs */
+.ctaRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--color-neon);
+  color: #000;
+  font-family: var(--font-phonic);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btnPrimary:hover {
+  opacity: 0.85;
+}
+
+.btnDisabled {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.3);
+  font-family: var(--font-phonic);
+  font-size: 15px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: not-allowed;
+}
+
+.btnPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-family: var(--font-phonic);
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: not-allowed;
+}
+
+.btnComingSoon {
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.soonChip {
+  font-size: 10px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 2px 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-white);
+  font-family: var(--font-phonic);
+  font-size: 15px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.btnOutline:hover {
+  border-color: var(--color-white);
+}
+
+/* Suggestions */
+.suggestions {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.suggestionsLabel {
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 10px;
+}
+
+.suggestionsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestionChip {
+  background: rgba(35, 151, 203, 0.1);
+  border: 1px solid rgba(35, 151, 203, 0.3);
+  border-radius: 999px;
+  color: var(--color-neon);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.suggestionChip:hover {
+  background: rgba(35, 151, 203, 0.2);
+}

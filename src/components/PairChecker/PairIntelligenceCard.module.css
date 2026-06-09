@@ -1,0 +1,103 @@
+.wrapper {
+  margin-top: 48px;
+}
+
+.heading {
+  font-family: var(--font-phonic);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  transition: border-color 0.2s;
+}
+
+.card--supported {
+  border-color: rgba(74, 222, 128, 0.2);
+}
+
+.card--incomplete {
+  border-color: rgba(250, 204, 21, 0.2);
+}
+
+.card--not-available {
+  opacity: 0.5;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.dexLogo {
+  font-size: 20px;
+}
+
+.dexName {
+  font-family: var(--font-phonic);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-white);
+  flex: 1;
+}
+
+.statusPill {
+  font-size: 11px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 3px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pill--supported {
+  background: rgba(74, 222, 128, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.25);
+}
+
+.pill--incomplete {
+  background: rgba(250, 204, 21, 0.15);
+  color: #facc15;
+  border: 1px solid rgba(250, 204, 21, 0.25);
+}
+
+.pill--not-available {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.meta {
+  font-size: 12px;
+  font-family: var(--font-sans);
+  color: rgba(255, 255, 255, 0.3);
+  margin-bottom: 6px;
+}
+
+.bestFor {
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: rgba(255, 255, 255, 0.5);
+}

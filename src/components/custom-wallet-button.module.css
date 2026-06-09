@@ -1,0 +1,62 @@
+.connectBtn {
+  background: var(--color-neon);
+  color: #000;
+  border: none;
+  border-radius: 999px;
+  height: 40px;
+  padding: 0 20px;
+  font-family: var(--font-phonic);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.connectBtn:hover {
+  opacity: 0.85;
+}
+
+.accountWrapper {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.chainBtn, .accountBtn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-radius: 999px;
+  height: 40px;
+  padding: 0 16px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chainBtn:hover, .accountBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.wrongNetworkBtn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  height: 40px;
+  padding: 0 20px;
+  font-family: var(--font-phonic);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.loading {
+  opacity: 0;
+  pointer-events: none;
+}

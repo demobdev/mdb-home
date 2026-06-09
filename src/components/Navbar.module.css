@@ -1,0 +1,231 @@
+/* ================================================================
+   Navbar
+   ================================================================ */
+
+.nav {
+  position: relative;
+  z-index: 100;
+  height: var(--nav-height);
+  background-color: var(--color-dark);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.nav.scrolled {
+  border-bottom-color: var(--color-border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 30px;
+  gap: 0;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* Desktop links */
+.desktopLinks {
+  display: none;
+  list-style: none;
+  margin: 0 0 0 36px;
+  padding: 0;
+  align-items: center;
+  gap: 0;
+}
+
+@media (min-width: 1280px) {
+  .desktopLinks {
+    display: flex;
+  }
+}
+
+.desktopLinks li {
+  white-space: nowrap;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  height: var(--nav-height);
+  font-family: var(--font-phonic);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--color-white);
+  text-decoration: none;
+  transition: color 0.15s;
+  position: relative;
+}
+.navLink:hover { color: var(--color-neon); }
+
+.navLinkActive {
+  color: var(--color-neon);
+}
+.navLinkActive::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 14px;
+  right: 14px;
+  height: 2px;
+  background: var(--color-neon);
+  border-radius: 2px 2px 0 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+/* Desktop CTAs */
+.desktopCtas {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 768px) {
+  .desktopCtas {
+    display: flex;
+  }
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 28px;
+  border-radius: 36px;
+  border: 1px solid var(--color-neon);
+  color: var(--color-neon);
+  font-size: 16px;
+  font-weight: 400;
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+  text-decoration: none;
+}
+
+.btnOutline:hover {
+  opacity: 0.8;
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 28px;
+  border-radius: 36px;
+  border: 1px solid var(--color-neon);
+  background: var(--color-neon);
+  color: var(--color-dark);
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+  text-decoration: none;
+}
+
+.btnPrimary:hover {
+  opacity: 0.85;
+}
+
+/* Hamburger */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  margin-left: auto;
+}
+
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+}
+
+.bar {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background: var(--color-white);
+  border-radius: 2px;
+}
+
+/* Mobile Drawer */
+.drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: var(--color-dark);
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px 32px;
+  overflow-y: auto;
+}
+
+.drawerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-height);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  color: var(--color-white);
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  line-height: 1;
+}
+
+.drawerLinks {
+  list-style: none;
+  margin: 0;
+  padding: 24px 0;
+  flex: 1;
+}
+
+.drawerLink {
+  display: block;
+  padding: 14px 0;
+  font-family: var(--font-phonic);
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--color-white);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-border);
+  transition: color 0.15s;
+}
+.drawerLink:hover { color: var(--color-neon); }
+.drawerLinkActive { color: var(--color-neon); }
+
+.drawerCtas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.drawerCtas .btnOutline,
+.drawerCtas .btnPrimary {
+  width: 100%;
+  justify-content: center;
+}

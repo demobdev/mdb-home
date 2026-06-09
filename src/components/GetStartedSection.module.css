@@ -1,0 +1,127 @@
+/* ================================================================
+   GetStarted Section — texture video background, centered CTA
+   ================================================================ */
+
+.section {
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .section {
+    height: 704px;
+  }
+}
+
+/* Video layer */
+.videoWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--color-black);
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Content */
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+  min-height: 400px;
+  padding: 0 24px;
+}
+
+.spacerTop {
+  height: 150px;
+}
+
+@media (min-width: 768px) {
+  .spacerTop {
+    height: 0;
+  }
+}
+
+.headline {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  font-weight: 400;
+  letter-spacing: -0.4px;
+  line-height: 48px;
+  color: var(--color-white);
+  white-space: pre-line;
+  max-width: 14.5em;
+  margin: 0;
+}
+
+@media (min-width: 426px) and (max-width: 1023px) {
+  .headline {
+    font-size: 53px;
+    letter-spacing: -1px;
+    line-height: 60px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .headline {
+    font-size: 72px;
+    letter-spacing: -1px;
+    line-height: 78px;
+  }
+}
+
+.spacerSmall {
+  height: 24px;
+}
+
+@media (min-width: 768px) {
+  .spacerSmall {
+    height: 32px;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 32px;
+  border-radius: 36px;
+  border: 1px solid var(--color-neon);
+  background: var(--color-neon);
+  color: var(--color-dark);
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.spacerBottom {
+  height: 80px;
+}
+
+@media (min-width: 768px) {
+  .spacerBottom {
+    height: 0;
+  }
+}

@@ -1,0 +1,160 @@
+/* ================================================================
+   Crypto Section — full-bleed photo background, left text
+   ================================================================ */
+
+.section {
+  position: relative;
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .section {
+    height: 800px;
+  }
+}
+
+/* Background */
+.bgWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #000;
+}
+
+.bgImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Content overlay */
+.content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+
+.textWrap {
+  display: flex;
+  flex-direction: column;
+  max-width: 90%;
+  padding: 48px 24px;
+}
+
+@media (min-width: 768px) {
+  .textWrap {
+    margin-left: 15%;
+    max-width: 600px;
+    padding: 52px 0;
+    justify-content: center;
+    height: 100%;
+  }
+}
+
+.spacerTop {
+  height: 52px;
+}
+
+@media (min-width: 768px) {
+  .spacerTop {
+    height: 0;
+  }
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-neon);
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  .label {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+}
+
+.spacerSmall {
+  height: 16px;
+}
+
+@media (min-width: 768px) {
+  .spacerSmall {
+    height: 24px;
+  }
+}
+
+.headline {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  color: var(--color-white);
+  margin: 0;
+}
+
+@media (min-width: 426px) and (max-width: 1023px) {
+  .headline {
+    font-size: 48px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .headline {
+    font-size: 64px;
+  }
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-white);
+  margin: 0;
+}
+
+@media (min-width: 426px) {
+  .body {
+    font-size: 20px;
+  }
+}
+
+.spacerBottom {
+  height: 350px;
+}
+
+@media (min-width: 768px) {
+  .spacerBottom {
+    height: 0;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  height: 44px;
+  padding: 0 32px;
+  border-radius: 36px;
+  background: var(--color-neon);
+  border: 1px solid var(--color-neon);
+  color: var(--color-dark);
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}

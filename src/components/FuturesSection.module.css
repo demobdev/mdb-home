@@ -1,0 +1,178 @@
+/* ================================================================
+   Futures Section — dark background duplex layout
+   ================================================================ */
+
+.section {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  width: 100%;
+  position: relative;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column-reverse;
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    flex-direction: row;
+    height: 800px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    height: 800px;
+  }
+}
+
+/* Image column */
+.mediaCol {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .mediaCol {
+    width: 50%;
+    height: 100%;
+  }
+}
+
+.mediaWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding-top: 50px;
+}
+
+@media (min-width: 768px) {
+  .mediaWrap {
+    padding-top: 0;
+    align-items: flex-end;
+  }
+}
+
+.phoneImg {
+  display: block;
+  max-width: 464px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+/* Text column */
+.textCol {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .textCol {
+    width: 50%;
+    height: 100%;
+  }
+}
+
+.textInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 48px 24px;
+}
+
+@media (min-width: 768px) {
+  .textInner {
+    padding: 52px;
+  }
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-neon);
+  margin: 0 0 8px;
+}
+
+@media (min-width: 1024px) {
+  .label {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+}
+
+.headline {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  color: var(--color-white);
+  margin: 0 0 16px;
+}
+
+@media (min-width: 426px) and (max-width: 1023px) {
+  .headline {
+    font-size: 48px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .headline {
+    font-size: 64px;
+  }
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-white);
+  margin: 0;
+  max-width: 90%;
+}
+
+@media (min-width: 426px) {
+  .body {
+    font-size: 20px;
+  }
+}
+
+.btnWrap {
+  margin-top: 24px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 32px;
+  border-radius: 36px;
+  background: var(--color-neon);
+  border: 1px solid var(--color-neon);
+  color: var(--color-black);
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.finePrint {
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-white);
+  opacity: 0.6;
+}

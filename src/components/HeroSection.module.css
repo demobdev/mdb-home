@@ -1,0 +1,163 @@
+/* ================================================================
+   Hero Section — full-bleed video + centered content
+   ================================================================ */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: var(--nav-height);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    height: 900px;
+    justify-content: center;
+  }
+}
+
+/* Video layer */
+.videoWrap {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-dark);
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Content */
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 900px;
+  padding: 0 24px;
+}
+
+.spacerTop {
+  height: 80px;
+}
+
+@media (min-width: 768px) {
+  .spacerTop {
+    height: 0;
+  }
+}
+
+.headline {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--color-white);
+  white-space: pre-line;
+  margin: 0;
+}
+
+@media (min-width: 426px) and (max-width: 1023px) {
+  .headline {
+    font-size: 64px;
+    line-height: 70px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .headline {
+    font-size: 80px;
+    line-height: 80px;
+  }
+}
+
+.body {
+  font-family: var(--font-phonic);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-white);
+  max-width: 480px;
+}
+
+@media (min-width: 426px) {
+  .body {
+    font-size: 16px;
+  }
+}
+
+.spacerSmall {
+  height: 24px;
+}
+
+@media (min-width: 768px) {
+  .spacerSmall {
+    height: 32px;
+  }
+}
+
+.ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .ctas {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 32px;
+  border-radius: 36px;
+  border: 1px solid var(--color-neon);
+  background: var(--color-neon);
+  color: var(--color-dark);
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.btnPrimary:hover {
+  opacity: 0.85;
+}
+
+.walletBtnWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.spacerBottom {
+  height: 300px;
+}
+
+@media (min-width: 768px) {
+  .spacerBottom {
+    height: 0;
+  }
+}

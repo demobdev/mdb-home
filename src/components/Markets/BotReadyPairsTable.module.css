@@ -1,0 +1,224 @@
+/* ── Table Wrapper ── */
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.1) transparent;
+}
+@media (max-width: 768px) { .tableWrap { display: none; } }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+/* ── Header ── */
+.thead tr {
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.th {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.35);
+  padding: 14px 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+.th.right { text-align: right; }
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.15s;
+}
+.sortable:hover { color: rgba(255,255,255,0.65); }
+.thActive { color: var(--color-neon) !important; }
+
+.sortArrow {
+  margin-left: 4px;
+  font-size: 10px;
+  opacity: 0.6;
+  vertical-align: middle;
+}
+.thActive .sortArrow { opacity: 1; }
+
+/* ── Rows ── */
+.row {
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.row:last-child { border-bottom: none; }
+.row:hover { background: rgba(255,255,255,0.03); }
+
+.td {
+  padding: 14px 16px;
+  vertical-align: middle;
+}
+.td.right { text-align: right; }
+
+/* ── Pair Cell ── */
+.pairCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pairIconGroup {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+/* The overlap effect on the second icon via a CSS class */
+.iconOverlap {
+  margin-left: -8px;
+}
+
+.pairName {
+  font-family: var(--font-phonic);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-white);
+}
+.pairSlash { color: rgba(255,255,255,0.3); margin: 0 1px; }
+
+/* ── DEX Cell ── */
+.dexCell { display: flex; flex-direction: column; gap: 2px; }
+.dexName  { font-family: var(--font-sans); font-size: 13px; color: rgba(255,255,255,0.75); }
+.chainName { font-family: var(--font-sans); font-size: 11px; color: rgba(255,255,255,0.3); }
+
+/* ── Data Cells ── */
+.price  { font-family: var(--font-phonic); font-size: 14px; font-weight: 600; color: var(--color-white); }
+.metric { font-family: var(--font-phonic); font-size: 13px; color: rgba(255,255,255,0.7); }
+.up     { color: #4ade80; font-family: var(--font-phonic); font-size: 13px; font-weight: 600; }
+.down   { color: #f87171; font-family: var(--font-phonic); font-size: 13px; font-weight: 600; }
+
+/* ── Badges ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badgePulse {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.badge--botReady   { background: rgba(35,151,203,0.15); color: var(--color-neon); border: 1px solid rgba(35,151,203,0.3); }
+.badge--grid       { background: rgba(59,130,246,0.12); color: #60a5fa; border: 1px solid rgba(59,130,246,0.25); }
+.badge--priceOnly  { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.4); border: 1px solid rgba(255,255,255,0.1); }
+.badge--lowLiq     { background: rgba(245,158,11,0.12); color: #fbbf24; border: 1px solid rgba(245,158,11,0.25); }
+.badge--unsupported{ background: rgba(239,68,68,0.08); color: #f87171; border: 1px solid rgba(239,68,68,0.15); }
+.badge--comingSoon { background: rgba(168,85,247,0.1); color: #c084fc; border: 1px solid rgba(168,85,247,0.2); }
+
+/* ── Action Buttons ── */
+.btnStart {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--color-neon);
+  color: #000;
+  font-family: var(--font-phonic);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+.btnStart:hover { opacity: 0.85; }
+
+.btnView {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.6);
+  font-family: var(--font-phonic);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+.btnView:hover { border-color: rgba(255,255,255,0.4); color: var(--color-white); }
+
+/* ── Empty State ── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 20px;
+  text-align: center;
+}
+.emptyIcon { font-size: 40px; }
+.emptyTitle {
+  font-family: var(--font-phonic);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-white);
+}
+.emptySub {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: rgba(255,255,255,0.4);
+  max-width: 400px;
+}
+
+/* ── Mobile Cards ── */
+.mobileList { display: none; flex-direction: column; gap: 10px; }
+@media (max-width: 768px) { .mobileList { display: flex; } }
+
+.mobileCard {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 16px;
+  cursor: pointer;
+  transition: background 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.mobileCard:hover { background: rgba(255,255,255,0.07); }
+
+.mobileTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.mobilePairRow { display: flex; align-items: center; gap: 8px; }
+.mobilePair { display: block; font-family: var(--font-phonic); font-size: 16px; font-weight: 700; color: var(--color-white); }
+.mobileDex  { display: block; font-family: var(--font-sans); font-size: 11px; color: rgba(255,255,255,0.4); margin-top: 2px; }
+
+.mobileStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.mobileLabel { display: block; font-family: var(--font-sans); font-size: 10px; text-transform: uppercase; letter-spacing: 0.07em; color: rgba(255,255,255,0.35); margin-bottom: 2px; }
+.mobileValue { display: block; font-family: var(--font-phonic); font-size: 13px; font-weight: 600; color: var(--color-white); }
+
+.mobileBottom { display: flex; align-items: center; justify-content: space-between; }
